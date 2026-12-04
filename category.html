@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قسم - صدفة</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">صدفة</div>
+        <nav><a href="index.html">الرئيسية</a></nav>
+        <div class="icons">
+            <div class="cart-icon" onclick="toggleCart()">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </header>
+
+    <div id="cartPopup" class="cart-popup">
+        <div class="cart-content">
+            <span class="close-btn" onclick="toggleCart()">&times;</span>
+            <h2>سلة المشتريات</h2>
+            <div id="cartItemsList" style="margin-bottom: 20px; text-align: right; max-height: 200px; overflow-y: auto;"></div>
+            <button class="btn" onclick="toggleCart()">متابعة التسوق</button>
+        </div>
+    </div>
+
+    <section class="categories" style="margin-top: 50px; min-height: 50vh;">
+        <h2 id="categoryTitle">اسم القسم</h2>
+        <div class="product-grid" id="categoryProducts"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

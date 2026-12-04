@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل المنتج - صدفة</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">صدفة</div>
+        <nav><a href="index.html">الرئيسية</a></nav>
+        <div class="icons">
+            <div class="cart-icon" onclick="toggleCart()">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </header>
+
+    <div id="cartPopup" class="cart-popup">
+        <div class="cart-content">
+            <span class="close-btn" onclick="toggleCart()">&times;</span>
+            <h2>سلة المشتريات</h2>
+            <div id="cartItemsList" style="margin-bottom: 20px; text-align: right; max-height: 200px; overflow-y: auto;"></div>
+            <button class="btn" onclick="toggleCart()">متابعة التسوق</button>
+        </div>
+    </div>
+
+    <section class="product-details">
+        <div class="product-image">
+            <img id="pImage" src="" alt="Product Image">
+        </div>
+        <div class="product-info">
+            <h1 id="pName">اسم المنتج</h1>
+            <p class="price" id="pPrice">$0.00</p>
+            <div class="rating">⭐⭐⭐⭐⭐ (4.8)</div>
+            <p class="description">هذا المنتج مصنوع من أجود الخامات، تصميم عصري وأنيق يناسب جميع المناسبات. متوفر بألوان ومقاسات متعددة.</p>
+            
+            <div class="options">
+                <label>اختر اللون:</label>
+                <select>
+                    <option>ذهبي</option>
+                    <option>فضي</option>
+                </select>
+                <label>اختر المقاس:</label>
+                <select>
+                    <option>Standard</option>
+                </select>
+            </div>
+
+            <button class="add-to-cart btn-large" id="addBtn">أضف إلى السلة</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
